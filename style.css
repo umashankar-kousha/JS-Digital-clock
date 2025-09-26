@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+@font-face {
+  font-family: "DS-Digital";
+  src: url("./fonts/DS-DIGIB.TTF");
+}
+
+.bg-container {
+  /*background: linear-gradient(135deg, #ccefff 0%, #ffddc1 100%);*/
+  background-color: #1a202c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.card {
+  /*background-color: #ffffff;*/
+  background-color: #1a202c;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+  padding: 30px 50px;
+  border-radius: 10px;
+}
+
+.time-container {
+  display: flex;
+  justify-content: center;
+  align-content: flex-start;
+}
+
+#time {
+  font-family: "DS-Digital";
+  font-size: 50px;
+  /*color: #333333;*/
+  color: #00ffff;
+  text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff;
+  font-weight: 600;
+}
+
+.am-pm {
+  font-family: "Roboto Mono", monospace;
+  font-size: 18px;
+  font-weight: 500;
+  color: #b3ffff;
+  margin-left: 9px;
+  padding-top: 5px;
+}
+
+.date {
+  font-family: "Roboto Mono";
+  font-size: 16px;
+  font-weight: 600;
+  /*color: #666666;*/
+  color: #ffffff;
+}
