@@ -6,7 +6,6 @@
 }
 
 .bg-container {
-  /*background: linear-gradient(135deg, #ccefff 0%, #ffddc1 100%);*/
   background-color: #1a202c;
   display: flex;
   justify-content: center;
@@ -16,7 +15,6 @@
 }
 
 .card {
-  /*background-color: #ffffff;*/
   background-color: #1a202c;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 
@@ -33,7 +31,7 @@
 #time {
   font-family: "DS-Digital";
   font-size: 50px;
-  /*color: #333333;*/
+
   color: #00ffff;
   text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff;
   font-weight: 600;
@@ -52,6 +50,47 @@
   font-family: "Roboto Mono";
   font-size: 16px;
   font-weight: 600;
-  /*color: #666666;*/
+
   color: #ffffff;
+}
+
+.dark-mode {
+  background-color: #ffffff;
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 5px;
+  position: absolute;
+  top: 20px;
+  right: 0px;
+  color: #333333;
+}
+
+.dark-mode:hover {
+  cursor: pointer;
+}
+
+.bg-container-lt {
+  background: linear-gradient(135deg, #ccefff 0%, #ffddc1 100%);
+}
+
+.card-lt {
+  background-color: #ffffff;
+}
+
+.time-lt {
+  color: #333333 !important;
+  text-shadow: none !important;
+}
+
+.date-lt {
+  color: #666666;
+}
+
+.am-pm-lt {
+  color: #666666;
+}
+
+.dark-mode-lt {
+  background-color: transparent;
 }
